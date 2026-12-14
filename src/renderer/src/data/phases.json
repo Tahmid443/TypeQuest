@@ -1,0 +1,12 @@
+[
+  { "id": "phase-1", "order": 1, "title": "Keyboard Fundamentals", "description": "Layout, posture, hand placement, finger responsibilities.", "gemCost": 0, "requires": null },
+  { "id": "phase-2", "order": 2, "title": "Home Row", "description": "A S D F and J K L ; — the anchor keys.", "gemCost": 20, "requires": "phase-1" },
+  { "id": "phase-3", "order": 3, "title": "Top Row", "description": "Q W E R T Y U I O P.", "gemCost": 30, "requires": "phase-2" },
+  { "id": "phase-4", "order": 4, "title": "Bottom Row", "description": "Z X C V B N M , . /", "gemCost": 30, "requires": "phase-3" },
+  { "id": "phase-5", "order": 5, "title": "Capital Letters", "description": "Left and right Shift, capitalization.", "gemCost": 40, "requires": "phase-4" },
+  { "id": "phase-6", "order": 6, "title": "Numbers and Symbols", "description": "Number row and shifted symbols.", "gemCost": 50, "requires": "phase-5" },
+  { "id": "phase-7", "order": 7, "title": "Word Building", "description": "Common English words and tricky combinations.", "gemCost": 60, "requires": "phase-6" },
+  { "id": "phase-8", "order": 8, "title": "Sentences and Paragraphs", "description": "Punctuation, capitalization, reading while typing.", "gemCost": 60, "requires": "phase-7" },
+  { "id": "phase-9", "order": 9, "title": "Speed Training", "description": "20, 30, 40, 50 WPM exercises.", "gemCost": 70, "requires": "phase-8" },
+  { "id": "phase-10", "order": 10, "title": "Professional Typing", "description": "Long-form documents and final examination.", "gemCost": 80, "requires": "phase-9" }
+]
