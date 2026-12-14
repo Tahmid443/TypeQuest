@@ -6,7 +6,7 @@ TypeQuest is a free, offline-first desktop typing tutor designed to help you imp
 
 ## 📥 Download
 
-### [⬇️ Download TypeQuest for Windows](https://github.com/Tahmid443/TypeQuest/releases/download/v1.0.0/TypeQuest%20Setup%201.0.0.exe)
+### [⬇️ Download TypeQuest for Windows](https://github.com/Tahmid443/TypeQuest/releases/latest)
 
 Download the latest `.exe` installer and install TypeQuest on your Windows PC.
 
